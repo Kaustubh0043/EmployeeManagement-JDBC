@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS jdbc;
+USE jdbc;
+
+CREATE TABLE IF NOT EXISTS employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    salary DOUBLE
+);
